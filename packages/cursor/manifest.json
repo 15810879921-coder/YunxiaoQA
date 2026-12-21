@@ -1,6 +1,6 @@
-﻿{
-    "client":  "cursor",
-    "skill":  "YunxiaoQA",
-    "archive":  "YunxiaoQA.zip",
-    "sha256":  "3f4b257aedfc0270a9112fbb72f91b1b9081dbc94d0cb0ae3784c8668735e750"
+{
+    "client": "cursor",
+    "skill": "YunxiaoQA",
+    "archive": "YunxiaoQA.zip",
+    "sha256": "fa3591e58c66b31021c79b893b710adad766fd9091ee4bec84cfb7d80ac2eb62"
 }

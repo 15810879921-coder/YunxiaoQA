@@ -1,6 +1,6 @@
-﻿{
-    "client":  "codex",
-    "skill":  "YunxiaoQA",
-    "archive":  "YunxiaoQA.zip",
-    "sha256":  "22744d7d419b27b9596da2f2c0cc9043b62eb70e1834dd0b3e4d5a1321245e8c"
+{
+    "client": "codex",
+    "skill": "YunxiaoQA",
+    "archive": "YunxiaoQA.zip",
+    "sha256": "b6183b7d7a86ffcd56d36b8c3abb7f61849303283dbe53b5040e352aee1deb67"
 }

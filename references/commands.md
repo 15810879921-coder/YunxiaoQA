@@ -33,7 +33,7 @@
 
 ## UI 多账号验收（测试环境）
 
-多角色/多用户 UI 验收时，**切账号**按 [test-env-account-switch.md](test-env-account-switch.md)：退出 → 登录目标用户名，密码统一 `admin123`；同账号多角色用「切换角色」。缺陷证据只写用户名/花名，不写密码。
+多角色/多用户 UI 验收时，**切账号**按 [test-env-account-switch.md](test-env-account-switch.md)：退出 → 登录目标用户名，使用本地加密账号表/环境变量中的各自独立强密码（严禁明文入仓）；同账号多角色用「切换角色」。缺陷证据只写用户名/花名，不写密码。
 
 ## 口令细则
 
